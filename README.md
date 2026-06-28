@@ -54,4 +54,4 @@ This generates `models/model.pkl` in the workspace.
 ```bash
 python app.py
 ```
-Visit the local dashboard at: [http://127.0.0.1:5000](http://127.0.0.1:5000)
+Visit the local dashboard at: http://127.0.0.1:5001/dashboard
